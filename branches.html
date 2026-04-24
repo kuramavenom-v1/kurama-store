@@ -1,26 +1,25 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <style>
-        body { background: #000; color: #ffd700; text-align: center; font-family: sans-serif; }
-        .btn { display: block; width: 70%; margin: 15px auto; padding: 12px; border: 1px solid #ffd700; color: #fff; text-decoration: none; border-radius: 8px; }
+        body { background: #000; color: #ffd700; text-align: center; margin: 0; height: 100vh; overflow-y: auto; padding: 20px; }
+        .btn { display: block; width: 90%; max-width: 300px; margin: 10px auto; padding: 12px; border: 1px solid #ffd700; color: #fff; text-decoration: none; border-radius: 8px; font-size: 0.9em; }
+        .back { color: #fff; text-decoration: none; display: block; margin-bottom: 20px; }
     </style>
 </head>
 <body>
-    <a href="index.html" style="color:#fff; display:block; margin:20px;">✖ رجوع</a>
-    <h1>الفروع ( numbers )</h1>
-    <a href="#" class="btn">فرع +50</a>
-    <a href="#" class="btn">فرع +100</a>
-    <a href="#" class="btn">فرع +150</a>
-    <a href="#" class="btn">فرع +250</a>
-    <a href="#" class="btn">فرع +300</a>
-    <a href="#" class="btn">فرع +400</a>
-    <a href="#" class="btn">فرع +450</a>
-    <a href="#" class="btn">فرع +500</a>
-    <a href="#" class="btn">فرع +700</a>
-    <a href="#" class="btn">فرع +1000</a>
-    <div style="margin-top:50px; color:#444;">kurama store 2026</div>
+    <a href="index.html" class="back">✖ رجوع للرئيسية</a>
+    <h2 style="text-shadow: 0 0 10px #ffd700;">الفروع ( numbers )</h2>
+    <div id="branch-list"></div>
+    <script>
+        const branches = [50, 100, 150, 250, 300, 400, 450, 500, 700, 1000];
+        const container = document.getElementById('branch-list');
+        branches.forEach(num => {
+            container.innerHTML += `<a href="https://wa.me/14742318614?text=السلام%20عليكم%20ابغا%20اشتري%20ذا%20المنتج%20(فرع%20+${num})" class="btn">فرع +${num}</a>`;
+        });
+    </script>
+    <div style="margin-top:20px; color:#444; font-size: 0.8em;">kurama store 2026</div>
 </body>
 </html>
 
