@@ -2,24 +2,23 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <style>
-        body { background: #000; color: #ffd700; text-align: center; font-family: sans-serif; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; padding: 20px; }
-        .year-btn { padding: 15px; border: 1px solid #ffd700; color: #fff; text-decoration: none; border-radius: 5px; }
-        .back { color: #fff; display: block; margin: 20px; text-decoration: none; }
+        body { background: #000; color: #ffd700; text-align: center; margin: 0; width: 100vw; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 20px; overflow-y: auto; flex-grow: 1; }
+        .year-btn { padding: 10px; border: 1px solid #ffd700; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.8em; }
+        .back { color: #fff; text-decoration: none; padding: 20px; display: block; text-align: right; }
     </style>
 </head>
 <body>
     <a href="index.html" class="back">✖ رجوع للرئيسية</a>
-    <h1>قسم التأسيسات</h1>
+    <h2>التأسيسات</h2>
     <div class="grid" id="years"></div>
     <script>
-        const container = document.getElementById('years');
         for(let i=2011; i<=2026; i++) {
-            container.innerHTML += `<a href="#" class="year-btn">تاسيس ${i}</a>`;
+            document.getElementById('years').innerHTML += `<a href="https://api.whatsapp.com/send?phone=14742318614&text=السلام%20عليكم%20ابغا%20اشتري%20ذا%20المنتج%20(تأسيس%20${i})" class="year-btn">تأسيس ${i}</a>`;
         }
     </script>
-    <div style="margin-top:50px; color:#444;">kurama store 2026</div>
+    <div style="padding:10px; color:#444; font-size:0.7em;">kurama store 2026</div>
 </body>
 </html>
-
